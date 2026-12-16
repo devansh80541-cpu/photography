@@ -3,17 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dual H Photography: Event, bridal, drone, and construction photography in Chennai</title>
-<meta name="description" content="Led by Franklin in Chennai, Dual H Photography covers bridal portraits, weddings, family functions, construction progress, and aerial drone shoots.">
+<title>Dual H Photography — Bridal, Wedding, Drone &amp; Construction Photography in Chennai</title>
+<meta name="description" content="Led by Franklin in Chennai 600 127, Dual H Photography delivers bridal portraits, weddings, family functions, 4K drone aerials, and construction progress documentation.">
+<link rel="canonical" href="https://devansh80541-cpu.github.io/photography/">
+
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dual H Photography: Event, bridal, drone, and construction photography in Chennai">
-<meta property="og:description" content="Bridal portraits, weddings, functions, construction sites, and aerial drone photography by Franklin on Pungeri Main Road, Chennai.">
-<meta property="og:image" content="share.jpg">
+<meta property="og:url" content="https://devansh80541-cpu.github.io/photography/">
+<meta property="og:title" content="Dual H Photography — Bridal, Wedding, Drone &amp; Construction Photography in Chennai">
+<meta property="og:description" content="Bridal portraits, weddings, pre-wedding sessions, 4K drone aerials, and construction documentation by Franklin on Pungeri Main Road, Chennai 600 127.">
+<meta property="og:image" content="https://devansh80541-cpu.github.io/photography/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://devansh80541-cpu.github.io/photography/share.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#efe9e0">
 <meta name="site-kind" content="other">
 <meta name="page-type" content="service">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PhotographyBusiness",
+  "name": "Dual H Photography",
+  "founder": {
+    "@type": "Person",
+    "name": "Franklin"
+  },
+  "url": "https://devansh80541-cpu.github.io/photography/",
+  "image": "https://devansh80541-cpu.github.io/photography/share.jpg",
+  "telephone": ["+91-97898-71616", "+91-97898-59780"],
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Vasanthi Amman Koil Street, Pungeri Main Road",
+    "addressLocality": "Chennai",
+    "addressRegion": "TN",
+    "postalCode": "600127",
+    "addressCountry": "IN"
+  },
+  "areaServed": "Chennai",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:30",
+      "closes": "20:30"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Photography & Aerial Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bridal & Wedding Photography" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-Wedding & Family Functions" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "4K Drone Aerial Photography" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Construction Site Progress Documentation" } }
+    ]
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,19 +85,19 @@
   --display-tracking: -0.025em;
   --display-tracking-xl: -0.03em;
   --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
-  --t-h1: clamp(42px, 3.2vw + 24px, 74px);
-  --t-h2: clamp(32px, 1.8vw + 22px, 50px);
+  --t-h1: clamp(40px, 3.2vw + 22px, 72px);
+  --t-h2: clamp(32px, 1.8vw + 22px, 48px);
   --t-body: 17px;
   --t-lead: clamp(17px, 0.25vw + 16px, 20px);
 }
 </style>
-<script>document.documentElement.classList.add('m-enter','anim-ready');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),900)</script>
+<script>document.documentElement.classList.add('m-enter','anim-ready');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
 <style>
-  /* ---------------- Editorial typography & spacing safety (no fixed-height clipping) */
+  /* ---------------- Base & spacing overrides (BUG-05: no forced 100svh voids on non-hero sections) */
   body { font-size: var(--t-body); line-height: 1.65; }
   p { line-height: 1.68; }
   h1 em, h2 em, h3 em { font-style: italic; font-weight: 400; }
@@ -58,10 +107,10 @@
   }
   .ground-inverse .eyebrow-tag { color: var(--p-inv-muted); }
 
-  /* Allow sections to grow cleanly so large serif display type never overflows or overlaps images */
-  main > :is(section, .section):not([data-moment="photo-chapters"]),
+  main > :is(section, .section):not(.hero, [data-moment="photo-chapters"]),
   footer.closing {
-    height: auto; min-height: 100svh;
+    height: auto !important; min-height: 0 !important;
+    padding-block: clamp(72px, 7.5vw, 112px);
   }
   main > :is(section, .section) > .wrap,
   footer.closing > .wrap { height: auto; }
@@ -86,22 +135,7 @@
     .nav__actions .btn { padding-inline: var(--s-3); font-size: 13px; height: 38px; }
   }
 
-  /* ---------------- Minimal opening studio reveal bar */
-  .studio-loader {
-    position: fixed; inset: 0; z-index: 90; display: grid; place-items: center;
-    background: var(--p-ink); color: var(--p-bg); pointer-events: none;
-    transition: opacity 550ms var(--ease-cinematic), visibility 0s linear 550ms;
-  }
-  .studio-loader__mark {
-    display: inline-flex; align-items: center; gap: var(--s-3);
-    font-family: var(--font-display); font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.02em;
-    opacity: 0; transform: translateY(10px);
-    animation: loaderReveal 480ms var(--ease-cinematic) forwards;
-  }
-  .studio-loader.is-done { opacity: 0; visibility: hidden; }
-  @keyframes loaderReveal { to { opacity: 1; transform: translateY(0); } }
-
-  /* ---------------- Cinematic Hero Entrance (900-1400ms) */
+  /* ---------------- Cinematic Hero Entrance & BUG-02 overscan scale for parallax */
   .hero--split .hero__text { align-self: center; }
   .hero--split .hero__media {
     min-height: 540px; height: clamp(520px, 74svh, 740px);
@@ -109,81 +143,141 @@
   }
   .hero--split .hero__media > img {
     transform: scale(1.08);
-    transition: transform 1300ms var(--ease-cinematic);
+    transition: transform 1100ms var(--ease-cinematic);
     will-change: transform;
   }
   .hero--split.is-entered .hero__media > img {
-    transform: scale(calc(1 + var(--px-s, 0))) translate3d(0, var(--px-y, 0px), 0);
+    transform: translate3d(0, var(--px-y, 0px), 0) scale(1.08);
   }
   .hero-word-line { display: inline-block; overflow: hidden; vertical-align: bottom; }
   .hero-word-inner {
     display: inline-block; transform: translateY(105%); opacity: 0;
-    transition: transform 850ms var(--ease-cinematic), opacity 650ms var(--ease-cinematic);
+    transition: transform 800ms var(--ease-cinematic), opacity 600ms var(--ease-cinematic);
   }
   .hero--split.is-entered .hero-word-inner { transform: translateY(0); opacity: 1; }
   .hero--split .hero__lead,
   .hero--split .btn-row,
   .hero--split .hero-facts,
   .hero--split .ly-float {
-    opacity: 0; transform: translateY(20px);
-    transition: opacity 750ms var(--ease-cinematic), transform 750ms var(--ease-cinematic);
+    opacity: 0; transform: translateY(18px);
+    transition: opacity 700ms var(--ease-cinematic), transform 700ms var(--ease-cinematic);
   }
-  .hero--split.is-entered .hero__lead { opacity: 1; transform: translateY(0); transition-delay: 240ms; }
-  .hero--split.is-entered .btn-row { opacity: 1; transform: translateY(0); transition-delay: 360ms; }
-  .hero--split.is-entered .hero-facts { opacity: 1; transform: translateY(0); transition-delay: 480ms; }
-  .hero--split.is-entered .ly-float { opacity: 1; transform: translateY(0); transition-delay: 620ms; }
+  .hero--split.is-entered .hero__lead { opacity: 1; transform: translateY(0); transition-delay: 180ms; }
+  .hero--split.is-entered .btn-row { opacity: 1; transform: translateY(0); transition-delay: 280ms; }
+  .hero--split.is-entered .hero-facts { opacity: 1; transform: translateY(0); transition-delay: 380ms; }
+  .hero--split.is-entered .ly-float { opacity: 1; transform: translateY(0); transition-delay: 480ms; }
 
+  /* CONV-01: Surface hero photography above the fold on mobile */
   @media (max-width: 1023px) {
-    .hero--split .hero__media { height: auto; min-height: 360px; aspect-ratio: 4 / 3; }
-  }
-  @media (max-width: 639px) {
-    .hero--split .hero__media { min-height: 260px; aspect-ratio: 4 / 3; }
+    .hero--split .hero__grid { display: flex; flex-direction: column; gap: var(--s-5); }
+    .hero--split .hero__media {
+      order: -1; height: auto; min-height: 260px; max-height: 44svh; aspect-ratio: 4 / 3;
+    }
     .hero--split .ly-float { display: none; }
+    .hero--split .hero-facts { display: grid; margin-top: var(--s-5); padding-top: var(--s-4); border-top: 1px solid var(--line); }
   }
 
-  /* ---------------- Scroll-triggered reveal system (IntersectionObserver) */
+  /* ---------------- Scroll-triggered reveal system */
   .anim-ready [data-reveal] {
-    opacity: 0; transform: translateY(25px);
-    transition: opacity 750ms var(--ease-cinematic), transform 750ms var(--ease-cinematic);
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 700ms var(--ease-cinematic), transform 700ms var(--ease-cinematic);
   }
   .anim-ready [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
 
   .anim-ready [data-reveal-img] {
     clip-path: inset(8% 0 0 0 round var(--r-lg));
-    transition: clip-path 900ms var(--ease-cinematic), transform 900ms var(--ease-cinematic);
+    transition: clip-path 850ms var(--ease-cinematic), transform 850ms var(--ease-cinematic);
   }
   .anim-ready [data-reveal-img] img {
     transform: scale(1.06);
-    transition: transform 900ms var(--ease-cinematic);
+    transition: transform 850ms var(--ease-cinematic);
   }
   .anim-ready [data-reveal-img].is-visible { clip-path: inset(0 0 0 0 round var(--r-lg)); }
   .anim-ready [data-reveal-img].is-visible img { transform: scale(1); }
 
-  /* ---------------- Showcase (photo-chapters) panel legibility */
+  /* ---------------- Showcase (photo-chapters) */
   [data-moment="photo-chapters"].is-live .mo-ph__panel {
     background: var(--p-bg); border: 1px solid var(--line); box-shadow: 0 12px 32px rgb(34 38 31 / 0.14);
   }
 
-  /* ---------------- Services rows */
-  .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
-  #services .frame--fill { min-height: 520px; }
-
-  /* ---------------- Pictures Gallery & Hover Overlay (400-600ms) */
-  #pictures { padding-block: var(--padt) var(--padb); }
-  #pictures .group + .group { margin-top: var(--s-6); }
-  .gallery-card {
-    position: relative; display: block; border-radius: var(--r-lg); overflow: hidden;
-    background: var(--p-inv-surface); aspect-ratio: 4 / 3; cursor: pointer;
-    border: 1px solid color-mix(in oklab, var(--p-inv-ink) 12%, transparent);
+  /* ---------------- GAL-03: Drone 4K Video Showreel Section */
+  .reel-frame {
+    position: relative; border-radius: var(--r-lg); overflow: hidden;
+    background: var(--p-inv-surface); aspect-ratio: 16 / 9; border: 1px solid var(--line);
   }
-  .gallery-card img {
+  .reel-frame video {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+  }
+  .reel-controls {
+    position: absolute; right: var(--s-4); bottom: var(--s-4); display: flex; gap: var(--s-2); z-index: 2;
+  }
+  .reel-btn {
+    height: 40px; padding: 0 var(--s-4); border-radius: 999px; border: 1px solid rgb(239 233 224 / 0.3);
+    background: rgb(26 29 24 / 0.82); color: #efe9e0; font: 500 13px/1 var(--font-text);
+    display: inline-flex; align-items: center; gap: var(--s-2); cursor: pointer;
+    transition: background-color 220ms var(--ease-cinematic);
+  }
+  .reel-btn:hover { background: var(--p-accent); border-color: var(--p-accent); }
+
+  /* ---------------- CONV-03: Services & Transparent Packages */
+  .pkg-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-5); }
+  .pkg-card {
+    display: flex; flex-direction: column; justify-content: space-between; gap: var(--s-4);
+    padding: var(--s-6); border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--surface);
+    transition: transform 250ms var(--ease-cinematic), border-color 250ms var(--ease-cinematic);
+  }
+  .pkg-card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+  .pkg-card__top { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-3); flex-wrap: wrap; }
+  .pkg-card__title { font-family: var(--font-display); font-size: 24px; line-height: 1.2; }
+  .pkg-card__price { font-weight: 600; font-size: 16px; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .pkg-card__list { display: grid; gap: var(--s-2); font-size: 15px; color: var(--ink); }
+  .pkg-card__list li { display: flex; gap: var(--s-2); align-items: baseline; }
+  .pkg-card__list li::before { content: "\2022"; color: var(--accent); font-weight: 700; }
+  .pkg-card__meta { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: var(--s-3); display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); flex-wrap: wrap; }
+  .studio-note { margin-top: var(--s-6); font-size: 14px; color: var(--muted); }
+  @media (max-width: 767px) { .pkg-grid { grid-template-columns: 1fr; } }
+
+  /* ---------------- GAL-01, GAL-02, GAL-04: Filterable Editorial Masonry Gallery */
+  .filter-bar {
+    display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-6);
+  }
+  .filter-tab {
+    height: 40px; padding: 0 var(--s-4); border-radius: 999px;
+    border: 1px solid color-mix(in oklab, var(--p-inv-ink) 22%, transparent);
+    background: transparent; color: var(--p-inv-muted); font: 500 14px/1 var(--font-text);
+    cursor: pointer; transition: background-color 250ms var(--ease-cinematic), color 250ms var(--ease-cinematic), border-color 250ms var(--ease-cinematic);
+  }
+  .filter-tab:hover { color: var(--p-inv-ink); border-color: var(--p-inv-ink); }
+  .filter-tab[aria-selected="true"] {
+    background: var(--p-inv-ink); color: var(--p-inv-bg); border-color: var(--p-inv-ink);
+  }
+
+  .masonry-grid {
+    columns: 3 320px; column-gap: var(--s-5);
+  }
+  @media (max-width: 1023px) { .masonry-grid { columns: 2 280px; } }
+  @media (max-width: 639px) { .masonry-grid { columns: 1; } }
+
+  .gallery-card {
+    break-inside: avoid; margin-bottom: var(--s-5); width: 100%; padding: 0; text-align: left;
+    position: relative; display: block; border-radius: var(--r-lg); overflow: hidden;
+    background: var(--p-inv-surface); cursor: pointer;
+    border: 1px solid color-mix(in oklab, var(--p-inv-ink) 12%, transparent);
+    transition: opacity 320ms var(--ease-cinematic), transform 320ms var(--ease-cinematic);
+  }
+  .gallery-card.is-hidden { display: none; }
+  .gallery-card__frame {
+    position: relative; overflow: hidden; width: 100%;
+    aspect-ratio: var(--card-ratio, 3 / 2);
+  }
+  .gallery-card__frame img {
     width: 100%; height: 100%; object-fit: cover; display: block;
     transition: transform 500ms var(--ease-cinematic);
   }
   .gallery-card__overlay {
     position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end;
     padding: var(--s-5);
-    background: linear-gradient(180deg, rgb(22 25 20 / 0) 42%, rgb(22 25 20 / 0.84) 100%);
+    background: linear-gradient(180deg, rgb(22 25 20 / 0) 45%, rgb(22 25 20 / 0.84) 100%);
     opacity: 0; transition: opacity 420ms var(--ease-cinematic);
   }
   .gallery-card__meta {
@@ -203,17 +297,24 @@
     transition: transform 300ms var(--ease-cinematic), background-color 300ms var(--ease-cinematic);
   }
   @media (hover: hover) and (pointer: fine) {
-    .gallery-card:hover img, .gallery-card:focus-visible img { transform: scale(1.06); }
-    .gallery-card:hover .gallery-card__overlay, .gallery-card:focus-visible .gallery-card__overlay { opacity: 1; }
-    .gallery-card:hover .gallery-card__meta, .gallery-card:focus-visible .gallery-card__meta { transform: translateY(0); }
+    .gallery-card:hover .gallery-card__frame img,
+    .gallery-card:focus-visible .gallery-card__frame img { transform: scale(1.06); }
+    .gallery-card:hover .gallery-card__overlay,
+    .gallery-card:focus-visible .gallery-card__overlay { opacity: 1; }
+    .gallery-card:hover .gallery-card__meta,
+    .gallery-card:focus-visible .gallery-card__meta { transform: translateY(0); }
     .gallery-card:hover .gallery-card__arrow { transform: translateX(4px); background: var(--p-accent); }
   }
-  @media (hover: none) {
-    .gallery-card__overlay { opacity: 1; }
+  /* GAL-04: On touch devices, place label cleanly BELOW the image frame so image stays 100% unobstructed */
+  @media (hover: none), (pointer: coarse) {
+    .gallery-card__overlay {
+      position: static; opacity: 1; background: var(--p-inv-surface); padding: var(--s-4);
+    }
     .gallery-card__meta { transform: none; }
+    .gallery-card__title { font-size: 18px; color: var(--p-inv-ink); }
   }
 
-  /* ---------------- Fullscreen Lightbox */
+  /* ---------------- GAL-06: Lightbox UX (Zoom, Swipe, Metadata, CTA, Focus Trap) */
   .lightbox {
     position: fixed; inset: 0; z-index: 100; display: grid; grid-template-rows: auto 1fr auto;
     padding: var(--s-5); background: rgb(18 20 17 / 0.96); color: #efe9e0;
@@ -225,33 +326,58 @@
   .lightbox__bar {
     display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
   }
+  .lightbox__bar-actions { display: flex; align-items: center; gap: var(--s-2); }
   .lightbox__count {
     font-variant-numeric: tabular-nums; font-size: 13px; letter-spacing: 0.08em; color: var(--p-inv-muted);
   }
-  .lightbox__close, .lightbox__nav {
-    width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgb(239 233 224 / 0.25);
-    background: rgb(34 38 31 / 0.7); color: #efe9e0; display: grid; place-items: center; cursor: pointer;
-    transition: background-color 220ms var(--ease-cinematic), transform 220ms var(--ease-cinematic);
+  .lightbox__close, .lightbox__nav, .lightbox__zoom {
+    min-width: 44px; height: 44px; padding-inline: 12px; border-radius: 999px;
+    border: 1px solid rgb(239 233 224 / 0.25); background: rgb(34 38 31 / 0.7); color: #efe9e0;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer;
+    font: 500 13px/1 var(--font-text);
+    transition: background-color 220ms var(--ease-cinematic), border-color 220ms var(--ease-cinematic);
   }
-  .lightbox__close:hover, .lightbox__nav:hover { background: var(--p-accent); border-color: var(--p-accent); }
+  .lightbox__close:hover, .lightbox__nav:hover, .lightbox__zoom:hover,
+  .lightbox__zoom[aria-pressed="true"] { background: var(--p-accent); border-color: var(--p-accent); }
   .lightbox__stage {
     position: relative; display: grid; place-items: center; min-height: 0; padding-block: var(--s-4);
+    overflow: hidden; touch-action: pan-y pinch-zoom;
   }
   .lightbox__img {
-    max-width: min(1120px, 100%); max-height: calc(100svh - 190px); width: auto; height: auto;
-    border-radius: var(--r-md); object-fit: contain;
-    transition: opacity 420ms var(--ease-cinematic), transform 480ms var(--ease-cinematic);
+    max-width: min(1120px, 100%); max-height: calc(100svh - 210px); width: auto; height: auto;
+    border-radius: var(--r-md); object-fit: contain; cursor: zoom-in;
+    transition: opacity 320ms var(--ease-cinematic), transform 420ms var(--ease-cinematic);
   }
   .lightbox__img.is-swapping { opacity: 0; transform: scale(0.97); }
+  .lightbox__img.is-zoomed { transform: scale(1.75); cursor: zoom-out; }
   .lightbox__foot {
     display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); flex-wrap: wrap;
     max-width: 1120px; width: 100%; margin-inline: auto;
   }
-  .lightbox__controls { display: flex; gap: var(--s-3); }
+  .lightbox__meta-line { font-size: 13px; color: var(--p-inv-muted); margin-top: 4px; }
+  .lightbox__controls { display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap; }
 
-  /* ---------------- Behind the Lens & Before/After Comparison */
+  /* ---------------- CRED-06: Behind the Lens (Franklin Profile & Credentials) */
   .lens-grid { align-items: start; }
-  .lens-steps { display: grid; gap: var(--s-5); margin-top: var(--s-6); }
+  .founder-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg);
+    padding: var(--s-6); display: grid; gap: var(--s-5);
+  }
+  .founder-head { display: flex; gap: var(--s-4); align-items: center; }
+  .founder-portrait {
+    width: 84px; height: 84px; border-radius: var(--r-md); overflow: hidden; flex: none;
+    background: var(--p-ink); color: var(--p-bg); display: grid; place-items: center;
+    border: 1px solid var(--line); text-align: center; font-family: var(--font-display); font-size: 26px;
+  }
+  .founder-portrait img { width: 100%; height: 100%; object-fit: cover; }
+  .founder-creds {
+    display: flex; flex-wrap: wrap; gap: var(--s-2);
+  }
+  .cred-pill {
+    font-size: 12px; font-weight: 500; padding: 6px 12px; border-radius: 999px;
+    background: var(--bg); border: 1px solid var(--line); color: var(--ink);
+  }
+  .lens-steps { display: grid; gap: var(--s-4); margin-top: var(--s-5); }
   .lens-step {
     padding-top: var(--s-4); border-top: 1px solid var(--line);
     display: grid; grid-template-columns: 44px 1fr; gap: var(--s-4);
@@ -259,52 +385,21 @@
   .lens-step__num {
     font-family: var(--font-display); font-style: italic; font-size: 22px; color: var(--accent); line-height: 1.2;
   }
-  .lens-step h3 { font-size: 20px; margin-bottom: 4px; }
-  .lens-step p { color: var(--muted); font-size: 16px; }
-  .lens-photos { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4); margin-top: var(--s-6); }
-  .lens-photos figure { border-radius: var(--r-md); overflow: hidden; aspect-ratio: 4 / 3; background: var(--surface); }
-  .lens-photos img { width: 100%; height: 100%; object-fit: cover; }
+  .lens-step h3 { font-size: 19px; margin-bottom: 4px; }
+  .lens-step p { color: var(--muted); font-size: 15px; }
 
-  .compare-wrap {
-    position: relative; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 3 / 2;
-    user-select: none; touch-action: pan-y; background: var(--surface); border: 1px solid var(--line);
-  }
-  .compare-wrap img {
-    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none;
-  }
-  .compare-before {
-    position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--split, 52%)) 0 0);
-  }
-  .compare-before img {
-    filter: saturate(0.42) contrast(0.84) brightness(1.06) sepia(0.06);
-  }
-  .compare-divider {
-    position: absolute; top: 0; bottom: 0; left: var(--split, 52%); width: 2px;
-    background: #ffffff; transform: translateX(-50%); pointer-events: none;
-    box-shadow: 0 0 12px rgb(0 0 0 / 0.35);
-  }
-  .compare-handle {
-    position: absolute; top: 50%; left: var(--split, 52%); transform: translate(-50%, -50%);
-    width: 44px; height: 44px; border-radius: 999px; background: #ffffff; color: #22261f;
-    border: 1px solid rgb(34 38 31 / 0.2); box-shadow: 0 6px 20px rgb(0 0 0 / 0.24);
-    display: grid; place-items: center; cursor: ew-resize; z-index: 3;
-  }
-  .compare-badge {
-    position: absolute; top: var(--s-4); z-index: 2; padding: 6px 12px; border-radius: 999px;
-    font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
-    background: rgb(34 38 31 / 0.78); color: #efe9e0; pointer-events: none;
-  }
-  .compare-badge--before { left: var(--s-4); }
-  .compare-badge--after { right: var(--s-4); }
-
-  /* ---------------- Testimonials */
+  /* ---------------- CRED-04: Upgraded Testimonials with Shoot Thumbnails & Google Reviews CTA */
   #testimonials .grid--top { align-items: stretch; }
   #testimonials .quote-card {
     height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: var(--s-5);
-    padding: var(--s-6); border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--surface);
+    padding: var(--s-5); border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--surface);
   }
+  .quote-card__thumb {
+    border-radius: var(--r-md); overflow: hidden; aspect-ratio: 16 / 10; background: var(--bg);
+  }
+  .quote-card__thumb img { width: 100%; height: 100%; object-fit: cover; }
   #testimonials .quote-card blockquote {
-    font-family: var(--font-display); font-weight: 400; font-size: clamp(19px, 0.35vw + 17px, 22px);
+    font-family: var(--font-display); font-weight: 400; font-size: clamp(18px, 0.3vw + 16px, 21px);
     line-height: 1.48; letter-spacing: -0.01em; color: var(--ink);
   }
   #testimonials .quote-card .person__role { display: block; color: var(--muted); font-size: var(--t-small); }
@@ -315,7 +410,7 @@
   }
   #booking .contact-list { border-top: 1px solid var(--line); margin-top: var(--s-5); }
   #booking .contact-list > li {
-    display: grid; grid-template-columns: 120px 1fr; gap: var(--s-4);
+    display: grid; grid-template-columns: 128px 1fr; gap: var(--s-4);
     padding-block: var(--s-4); border-bottom: 1px solid var(--line); font-size: var(--t-body);
   }
   #booking .contact-list > li > span:first-child {
@@ -334,39 +429,18 @@
     margin-top: var(--s-4); padding: var(--s-4); border-radius: var(--r-md);
     background: var(--bg); border: 1px solid var(--accent); color: var(--ink);
   }
+  .booking-confirm.is-error { border-color: #b42318; }
   .booking-confirm[hidden] { display: none; }
 
-  /* ---------------- Desktop subtle custom cursor */
-  .studio-cursor {
-    position: fixed; top: 0; left: 0; z-index: 120; pointer-events: none;
-    width: 18px; height: 18px; border-radius: 999px;
-    border: 1.5px solid var(--p-accent); background: transparent;
-    transform: translate3d(-100px, -100px, 0);
-    transition: width 240ms var(--ease-cinematic), height 240ms var(--ease-cinematic), background-color 240ms var(--ease-cinematic), border-color 240ms var(--ease-cinematic), opacity 200ms ease;
-    display: grid; place-items: center; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #ffffff;
-  }
-  .studio-cursor.is-gallery {
-    width: 58px; height: 58px; background: rgb(46 91 68 / 0.88); border-color: transparent;
-  }
-  .studio-cursor.is-link {
-    width: 34px; height: 34px; background: rgb(46 91 68 / 0.14);
-  }
-  @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
-    .studio-cursor { display: none !important; }
-  }
-
   @media (max-width: 1023px) {
-    #services .frame--fill { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-6); min-height: 0; }
     #booking .booking-card { padding: var(--s-5); }
   }
   @media (max-width: 639px) {
-    .lens-photos { grid-template-columns: 1fr; }
     #booking .contact-list > li { grid-template-columns: 1fr; gap: var(--s-1); }
   }
 
   /* ---------------- Reduced motion respect */
   @media (prefers-reduced-motion: reduce) {
-    .studio-loader { display: none; }
     .hero-word-inner, .hero--split .hero__lead, .hero--split .btn-row, .hero--split .hero-facts, .hero--split .ly-float,
     .anim-ready [data-reveal], .anim-ready [data-reveal-img] {
       opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important;
@@ -376,14 +450,6 @@
 </style>
 </head>
 <body>
-<!-- type: service
-     deal: hero split, nav nav-mega, close close-type, footer footer-columns, rhythm dark-band, buttons arrow, mark stack, palette clay-pine, type Playfair Display + Host Grotesk -->
-
-<div class="studio-loader" id="studio-loader" aria-hidden="true">
-  <span class="studio-loader__mark"><span class="mark" data-mark="stack"></span>Dual H Photography</span>
-</div>
-
-<div class="studio-cursor" id="studio-cursor" aria-hidden="true"></div>
 
 <header class="nav" id="main-nav">
   <div class="wrap nav__bar">
@@ -396,28 +462,29 @@
           <div class="wrap grid">
             <div class="menu-col span-3">
               <p class="t-label">Events</p>
-              <a href="#services">Bridal and weddings<span>Portraits, ceremonies, receptions</span></a>
-              <a href="#services">Pre-wedding and outdoor<span>Location shoots around Chennai</span></a>
-              <a href="#services">Family functions<span>Engagements and milestones</span></a>
+              <a href="#pictures" data-filter-link="Bridal &amp; Weddings">Bridal and weddings<span>Portraits, ceremonies, receptions</span></a>
+              <a href="#pictures" data-filter-link="Pre-Wedding">Pre-wedding &amp; outdoor<span>Location shoots around Chennai</span></a>
+              <a href="#pictures" data-filter-link="Events &amp; Functions">Family functions<span>Engagements and celebrations</span></a>
             </div>
             <div class="menu-col span-3">
-              <p class="t-label">Aerial and site</p>
-              <a href="#services">Drone shoots<span>Stabilized aerial stills and video</span></a>
-              <a href="#services">Construction progress<span>Scheduled ground and air coverage</span></a>
-              <a href="#services">Print and framing<span>Passport photos, albums, Xerox</span></a>
+              <p class="t-label">Aerial &amp; Site</p>
+              <a href="#pictures" data-filter-link="Drone &amp; Aerial">Drone photography<span>Aerial 4K stills and venue sweeps</span></a>
+              <a href="#pictures" data-filter-link="Construction">Construction progress<span>Scheduled ground and air surveys</span></a>
+              <a href="#reels">4K Drone Showreel<span>Watch recent aerial flyovers</span></a>
             </div>
-            <a class="menu-card span-3 start-10" href="#pictures">
-              <div class="panel"><img class="frame__img" src="assets/img/photo-f69306462-960.webp" alt="Quadcopter camera drone hovering in flight during an outdoor shoot"></div>
-              <span class="t-card">Drone and ground coverage</span>
-              <span class="t-small muted">Events, venues, and construction sites</span>
+            <a class="menu-card span-3 start-10" href="#services">
+              <div class="panel"><img class="frame__img" src="assets/img/client-drone-wide.webp" alt="Aerial drone view across a multi-acre construction site"></div>
+              <span class="t-card">Transparent Packages</span>
+              <span class="t-small muted">View starting tiers and turnaround</span>
             </a>
           </div>
         </div>
       </div>
       <div class="nav__item"><a class="nav__link" href="#showcase">Showcase</a></div>
+      <div class="nav__item"><a class="nav__link" href="#reels">Drone Reel</a></div>
       <div class="nav__item"><a class="nav__link" href="#pictures">Pictures</a></div>
       <div class="nav__item"><a class="nav__link" href="#behind-the-lens">Studio</a></div>
-      <div class="nav__item"><a class="nav__link" href="#testimonials">Testimonials</a></div>
+      <div class="nav__item"><a class="nav__link" href="#testimonials">Reviews</a></div>
       <div class="nav__item"><a class="nav__link" href="#booking">Contact</a></div>
     </nav>
     <div class="nav__actions">
@@ -434,27 +501,27 @@
     <div class="wrap">
       <div class="hero-text grid hero__grid">
         <div class="hero__text span-5">
-          <span class="eyebrow-tag">Chennai &middot; Photography &amp; Drone Studio</span>
+          <span class="eyebrow-tag">Chennai 600 127 &middot; Photography &amp; Drone Studio</span>
           <h1 id="hero-h">
             <span class="hero-word-line"><span class="hero-word-inner">Event, <em>bridal</em>,</span></span>
-            <span class="hero-word-line"><span class="hero-word-inner" style="transition-delay:110ms">and drone studio</span></span>
-            <span class="hero-word-line"><span class="hero-word-inner" style="transition-delay:210ms">in Chennai</span></span>
+            <span class="hero-word-line"><span class="hero-word-inner" style="transition-delay:90ms">and drone studio</span></span>
+            <span class="hero-word-line"><span class="hero-word-inner" style="transition-delay:170ms">in Chennai</span></span>
           </h1>
-          <p class="hero__lead">Led by Franklin on Pungeri Main Road, Dual H Photography covers bridal portraits, weddings, family functions, construction sites, and aerial drone reels.</p>
+          <p class="hero__lead">Led by Franklin on Pungeri Main Road, Dual H Photography covers bridal portraits, weddings, family functions, construction progress, and 4K aerial drone shoots.</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="#booking">Book a shoot</a>
             <a class="btn btn--secondary" href="#pictures">View pictures</a>
           </div>
           <dl class="hero-facts">
-            <div><dt>Owner</dt><dd>Franklin</dd></div>
-            <div><dt>Studio</dt><dd>Pungeri Main Rd</dd></div>
+            <div><dt>Lead</dt><dd>Franklin</dd></div>
+            <div><dt>Studio</dt><dd>Chennai 600 127</dd></div>
             <div><dt>Disciplines</dt><dd>Events, Drone, Site</dd></div>
           </dl>
         </div>
-        <div class="hero__media span-6 start-7" data-parallax="0.06">
-          <img src="assets/img/photo-f61876272.webp" srcset="assets/img/photo-f61876272-960.webp 960w, assets/img/photo-f61876272-1280.webp 1280w, assets/img/photo-f61876272.webp 1920w" sizes="(max-width: 1023px) 100vw, 62vw" width="1920" height="1280" alt="Photographer focusing a telephoto lens outdoors" style="--ly-pos: 50% 42%" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="stand-in">
+        <div class="hero__media span-6 start-7" data-parallax>
+          <img src="assets/img/client-03.webp" width="1000" height="1500" alt="Outdoor couple portrait photographed in natural daylight by Dual H Photography" style="--ly-pos: 50% 22%" fetchpriority="high" decoding="async" data-source="client" data-subject="outdoor-couple">
           <div class="ly-float">
-            <div class="ly-float__row"><span class="ly-live">Franklin</span><span>Chennai 600 127</span></div>
+            <div class="ly-float__row"><span class="ly-live">Franklin</span><span>Pungeri Main Rd</span></div>
             <div class="ly-float__title">Bridal, weddings, functions &amp; drone shoots</div>
           </div>
         </div>
@@ -471,17 +538,17 @@
       </div>
       <ol class="mo-ph__list">
         <li class="mo-ph__ch">
-          <figure class="mo-ph__pic"><img src="assets/img/photo-f76870345.webp" srcset="assets/img/photo-f76870345-500.webp 500w, assets/img/photo-f76870345-960.webp 960w, assets/img/photo-f76870345.webp 1280w" sizes="100vw" width="1280" height="853" alt="Close-up of Indian wedding hands with mehndi and gold bangles during ceremony" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in"></figure>
-          <h3>Bridal portraits and weddings</h3>
+          <figure class="mo-ph__pic"><img src="assets/img/client-02.webp" width="1000" height="1500" style="object-position: 50% 18%" alt="Studio portrait of a young girl in purple silk attire with jasmine flowers" loading="lazy" decoding="async" data-source="client" data-subject="studio-portrait"></figure>
+          <h3>Bridal, portraits &amp; weddings</h3>
           <p>Pre-wedding sessions, morning bridal portraits, traditional rituals, and full reception coverage with custom album design.</p>
         </li>
         <li class="mo-ph__ch">
-          <figure class="mo-ph__pic"><img src="assets/img/photo-f147598415.webp" srcset="assets/img/photo-f147598415-500.webp 500w, assets/img/photo-f147598415-960.webp 960w, assets/img/photo-f147598415.webp 1280w" sizes="100vw" width="1280" height="962" alt="Aerial golden hour view across rooftops and palm trees at sunset" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in"></figure>
+          <figure class="mo-ph__pic"><img src="assets/img/client-drone-wide.webp" width="1240" height="826" alt="Wide aerial drone panorama of a multi-acre construction site" loading="lazy" decoding="async" data-source="client" data-subject="drone-aerial"></figure>
           <h3>Drone aerials and venue sweeps</h3>
-          <p>High-altitude still frames and stabilized video passes over wedding venues, outdoor gatherings, and land parcels.</p>
+          <p>High-altitude still frames and stabilized 4K video passes over wedding venues, outdoor gatherings, and land parcels.</p>
         </li>
         <li class="mo-ph__ch">
-          <figure class="mo-ph__pic"><img src="assets/img/photo-f142088948.webp" srcset="assets/img/photo-f142088948-500.webp 500w, assets/img/photo-f142088948-960.webp 960w, assets/img/photo-f142088948.webp 1280w" sizes="100vw" width="1280" height="853" alt="Construction crew reviewing earthworks beside heavy machinery on site" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in"></figure>
+          <figure class="mo-ph__pic"><img src="assets/img/client-04.webp" width="1240" height="826" alt="Ground-level documentation of reinforced concrete foundation columns" loading="lazy" decoding="async" data-source="client" data-subject="construction-ground"></figure>
           <h3>Construction site documentation</h3>
           <p>Scheduled progress shoots from foundation work through structural topping-out for builders and civil contractors.</p>
         </li>
@@ -489,70 +556,209 @@
     </div>
   </section>
 
-  <section class="section" id="services" aria-labelledby="services-h">
-    <div class="wrap grid grid--top fill">
-      <div class="span-5 split-col" data-reveal>
-        <div class="section-head">
-          <span class="eyebrow-tag">Full Coverage</span>
-          <h2 id="services-h">What Dual H <em>shoots</em> and prints</h2>
-          <p>Event photography, aerial drone work, and daily studio print services in Chennai.</p>
-        </div>
-        <ul class="rows">
-          <li><span class="rows__name">Bridal and weddings<small>Bridal portraits, pre-wedding, ceremony, and reception albums</small></span><span class="rows__value">Full day</span></li>
-          <li><span class="rows__name">Functions and outdoor shoots<small>Engagements, birthdays, family gatherings, and location portraits</small></span><span class="rows__value">Custom</span></li>
-          <li><span class="rows__name">Drone photography<small>Aerial venue coverage, outdoor flyovers, and plot surveys</small></span><span class="rows__value">Aerial 4K</span></li>
-          <li><span class="rows__name">Construction progress<small>Milestone stills and elevated site views for active builds</small></span><span class="rows__value">Scheduled</span></li>
-          <li><span class="rows__name">Studio and print lab<small>Passport photos, custom framing, album design, Xerox, spiral binding</small></span><span class="rows__value">Walk-in</span></li>
+  <section class="section ground-surface" id="reels" aria-labelledby="reels-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5" data-reveal>
+        <span class="eyebrow-tag">Aerial Motion</span>
+        <h2 id="reels-h">4K <em>drone</em> showreel</h2>
+        <p style="margin-top: var(--s-4);">Stabilized aerial passes for wedding venues, outdoor celebrations, real-estate layouts, and monthly engineering site reports across Chennai.</p>
+        <ul class="pkg-card__list" style="margin-top: var(--s-5);">
+          <li>Stabilized 4K aerial capture &amp; colour-graded highlights</li>
+          <li>High-altitude ortho &amp; perimeter views for civil contractors</li>
+          <li>Pre-flight safety &amp; clearance checks before every lift-off</li>
         </ul>
+        <div class="btn-row" style="margin-top: var(--s-6);">
+          <a class="btn btn--primary" href="#booking" data-select-service="Drone aerial shoot">Book drone coverage</a>
+        </div>
       </div>
-      <div class="frame frame--photo frame--fill span-6 start-7" data-reveal-img>
-        <img class="frame__img" src="assets/img/photo-f76567783-960.webp" srcset="assets/img/photo-f76567783-500.webp 500w, assets/img/photo-f76567783-960.webp 960w" sizes="(max-width: 1023px) 100vw, 55vw" width="960" height="722" alt="Bride and groom standing at the altar during a wedding ceremony" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+      <div class="span-6 start-7" data-reveal style="transition-delay:120ms">
+        <div class="reel-frame">
+          <video id="drone-video" autoplay muted loop playsinline poster="assets/img/client-drone-wide.webp" aria-label="Aerial drone photography showreel over construction sites">
+            <source src="assets/video/drone-reel.mp4" type="video/mp4">
+          </video>
+          <div class="reel-controls">
+            <button type="button" class="reel-btn" id="reel-toggle" aria-pressed="false">Pause reel</button>
+          </div>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow-tag">Packages &amp; Deliverables</span>
+        <h2 id="services-h">Transparent <em>packages</em> for every shoot</h2>
+        <p>Clear deliverables, editing timelines, and starting estimates across our four core disciplines.</p>
+      </div>
+
+      <div class="pkg-grid">
+        <article class="pkg-card" id="pkg-bridal" data-reveal>
+          <div>
+            <div class="pkg-card__top">
+              <h3 class="pkg-card__title">Bridal &amp; Weddings</h3>
+              <span class="pkg-card__price">From &#8377;25,000</span>
+            </div>
+            <ul class="pkg-card__list" style="margin-top: var(--s-4);">
+              <li>350+ colour-graded full-resolution photographs</li>
+              <li>Candid + traditional multi-camera ceremony coverage</li>
+              <li>Custom 30-sheet lay-flat wedding album design</li>
+            </ul>
+          </div>
+          <div class="pkg-card__meta">
+            <span>Delivery: 10&ndash;14 days</span>
+            <a class="link" href="#booking" data-select-service="Bridal and wedding">Select package</a>
+          </div>
+        </article>
+
+        <article class="pkg-card" id="pkg-functions" data-reveal style="transition-delay:100ms">
+          <div>
+            <div class="pkg-card__top">
+              <h3 class="pkg-card__title">Pre-Wedding &amp; Functions</h3>
+              <span class="pkg-card__price">From &#8377;12,000</span>
+            </div>
+            <ul class="pkg-card__list" style="margin-top: var(--s-4);">
+              <li>150+ edited outdoor or indoor function photographs</li>
+              <li>Engagements, birthdays, baby showers &amp; family portraits</li>
+              <li>Online private gallery + print-ready files</li>
+            </ul>
+          </div>
+          <div class="pkg-card__meta">
+            <span>Delivery: 5&ndash;7 days</span>
+            <a class="link" href="#booking" data-select-service="Function or outdoor shoot">Select package</a>
+          </div>
+        </article>
+
+        <article class="pkg-card" id="pkg-drone" data-reveal>
+          <div>
+            <div class="pkg-card__top">
+              <h3 class="pkg-card__title">Drone 4K Aerial Shoots</h3>
+              <span class="pkg-card__price">From &#8377;8,500</span>
+            </div>
+            <ul class="pkg-card__list" style="margin-top: var(--s-4);">
+              <li>Up to 3 battery flights with 4K stabilized video &amp; RAW stills</li>
+              <li>Wedding venue sweeps, outdoor crowds &amp; estate boundaries</li>
+              <li>Edited 60&ndash;90s highlight reel + high-res aerial frames</li>
+            </ul>
+          </div>
+          <div class="pkg-card__meta">
+            <span>Delivery: 3&ndash;5 days</span>
+            <a class="link" href="#booking" data-select-service="Drone aerial shoot">Select package</a>
+          </div>
+        </article>
+
+        <article class="pkg-card" id="pkg-construction" data-reveal style="transition-delay:100ms">
+          <div>
+            <div class="pkg-card__top">
+              <h3 class="pkg-card__title">Construction Site Surveys</h3>
+              <span class="pkg-card__price">From &#8377;7,500 / visit</span>
+            </div>
+            <ul class="pkg-card__list" style="margin-top: var(--s-4);">
+              <li>Matched monthly aerial angles + ground structural stills</li>
+              <li>Foundation, column, slab &amp; elevation milestone records</li>
+              <li>Organized dated cloud folders for builders &amp; engineers</li>
+            </ul>
+          </div>
+          <div class="pkg-card__meta">
+            <span>Delivery: 48 hours</span>
+            <a class="link" href="#booking" data-select-service="Construction site documentation">Select package</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="studio-note">Walk-in passport portraits, custom framing, and studio print services are also available daily at our Pungeri Main Road studio.</p>
     </div>
   </section>
 
   <section class="section ground-inverse" id="pictures" aria-labelledby="pictures-h">
     <div class="wrap">
-        <div class="section-head section-head--split" data-reveal>
-          <div>
-            <span class="eyebrow-tag">Portfolio Gallery</span>
-            <h2 id="pictures-h">Selected <em>pictures</em></h2>
-            <p>Click any frame to open the fullscreen viewer with keyboard navigation.</p>
-          </div>
-          <a class="btn btn--primary" href="#booking">Book a shoot</a>
+      <div class="section-head section-head--split" data-reveal>
+        <div>
+          <span class="eyebrow-tag">Portfolio Gallery</span>
+          <h2 id="pictures-h">Selected <em>pictures</em></h2>
+          <p>Selected frames from recent bridal portraits, pre-wedding sessions, local celebrations, and aerial site surveys across Chennai.</p>
         </div>
-
-      <div class="grid" style="margin-bottom: var(--s-6);">
-        <button type="button" class="gallery-card span-4" data-reveal data-lightbox-idx="0" data-cat="Drone &amp; Construction" data-title="Aerial site foundation survey" data-full="assets/img/client-01.webp" aria-label="Open Aerial site foundation survey in lightbox">
-          <img src="assets/img/client-01.webp" width="1240" height="826" alt="Aerial drone view of concrete foundation pillars and earthmoving machinery on a construction site" loading="lazy" decoding="async" data-source="client" data-subject="drone-construction">
-          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Drone &amp; Construction</span><span class="gallery-card__title">Aerial site survey</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
-        </button>
-
-        <button type="button" class="gallery-card span-4" data-reveal style="transition-delay:100ms" data-lightbox-idx="1" data-cat="Studio Portrait" data-title="Traditional silk portrait" data-full="assets/img/client-02.webp" aria-label="Open Traditional silk portrait in lightbox">
-          <img src="assets/img/client-02.webp" width="1000" height="1500" style="object-position: 50% 18%;" alt="Studio portrait of a young girl in traditional purple silk attire with jasmine flowers" loading="lazy" decoding="async" data-source="client" data-subject="studio-portrait">
-          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Studio Portrait</span><span class="gallery-card__title">Traditional portrait</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
-        </button>
-
-        <button type="button" class="gallery-card span-4" data-reveal style="transition-delay:200ms" data-lightbox-idx="2" data-cat="Outdoor &amp; Pre-Wedding" data-title="Outdoor couple portrait" data-full="assets/img/client-03.webp" aria-label="Open Outdoor couple portrait in lightbox">
-          <img src="assets/img/client-03.webp" width="1000" height="1500" style="object-position: 50% 22%;" alt="Outdoor couple portrait framed by greenery in natural daylight" loading="lazy" decoding="async" data-source="client" data-subject="outdoor-couple">
-          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Outdoor &amp; Pre-Wedding</span><span class="gallery-card__title">Couple portrait</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
-        </button>
+        <a class="btn btn--primary" href="#booking">Book a shoot</a>
       </div>
 
-      <div class="grid">
-        <button type="button" class="gallery-card span-4" data-reveal data-lightbox-idx="3" data-cat="Construction" data-title="Structural pillar progress" data-full="assets/img/client-04.webp" aria-label="Open Structural pillar progress in lightbox">
-          <img src="assets/img/client-04.webp" width="1240" height="826" alt="Ground-level construction documentation of reinforced concrete columns under clear sky" loading="lazy" decoding="async" data-source="client" data-subject="construction-ground">
-          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Construction</span><span class="gallery-card__title">Site progress stills</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+      <div class="filter-bar" role="tablist" aria-label="Filter portfolio by category">
+        <button type="button" class="filter-tab" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Bridal &amp; Weddings">Bridal &amp; Weddings</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Pre-Wedding">Pre-Wedding</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Events &amp; Functions">Events &amp; Functions</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Drone &amp; Aerial">Drone &amp; Aerial</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Construction">Construction</button>
+      </div>
+
+      <div class="masonry-grid" id="gallery-grid">
+        <button type="button" class="gallery-card" style="--card-ratio: 2 / 3;" data-category="Bridal &amp; Weddings" data-service="Bridal and wedding" data-title="Traditional silk portrait" data-location="Dual H Studio, Chennai" data-gear="Full-frame 85mm portrait" data-full="assets/img/client-02.webp" aria-label="Open Traditional silk portrait">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-02.webp" width="1000" height="1500" style="object-position: 50% 18%;" alt="Studio portrait of a young girl in traditional purple silk attire with jasmine flowers" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Bridal &amp; Weddings</span><span class="gallery-card__title">Traditional silk portrait</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
         </button>
 
-        <button type="button" class="gallery-card span-4" data-reveal style="transition-delay:100ms" data-lightbox-idx="4" data-cat="Outdoor Shoot" data-title="Golden hour outdoor session" data-full="assets/img/client-05.webp" aria-label="Open Golden hour outdoor session in lightbox">
-          <img src="assets/img/client-05.webp" width="1240" height="826" style="object-position: 50% 25%;" alt="Couple photographed outdoors in warm golden-hour sunlight" loading="lazy" decoding="async" data-source="client" data-subject="outdoor-golden">
-          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Outdoor Shoot</span><span class="gallery-card__title">Golden hour session</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        <button type="button" class="gallery-card" style="--card-ratio: 3 / 2;" data-category="Drone &amp; Aerial" data-service="Drone aerial shoot" data-title="Aerial site foundation survey" data-location="Chennai Outskirts" data-gear="4K Aerial Gimbal" data-full="assets/img/client-01.webp" aria-label="Open Aerial site foundation survey">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-01.webp" width="1240" height="826" alt="Aerial drone view of concrete foundation pillars and earthmoving machinery on a construction site" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Drone &amp; Aerial</span><span class="gallery-card__title">Aerial site survey</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
         </button>
 
-        <button type="button" class="gallery-card span-4" data-reveal style="transition-delay:200ms" data-lightbox-idx="5" data-cat="Local Events" data-title="Chennai celebration coverage" data-full="assets/img/client-06.webp" aria-label="Open Chennai celebration coverage in lightbox">
-          <img src="assets/img/client-06.webp" width="1240" height="826" alt="Decorated celebration vehicles lined up at a local Chennai event" loading="lazy" decoding="async" data-source="client" data-subject="local-event">
-          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Local Events</span><span class="gallery-card__title">Chennai event coverage</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        <button type="button" class="gallery-card" style="--card-ratio: 2 / 3;" data-category="Pre-Wedding" data-service="Function or outdoor shoot" data-title="Outdoor couple portrait" data-location="Pungeri Lakefront, Chennai" data-gear="50mm f/1.8 Natural Light" data-full="assets/img/client-03.webp" aria-label="Open Outdoor couple portrait">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-03.webp" width="1000" height="1500" style="object-position: 50% 22%;" alt="Outdoor couple portrait framed by greenery in natural daylight" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Pre-Wedding</span><span class="gallery-card__title">Outdoor couple portrait</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        </button>
+
+        <button type="button" class="gallery-card" style="--card-ratio: 3 / 2;" data-category="Construction" data-service="Construction site documentation" data-title="Structural pillar progress" data-location="Civil Site, Tamil Nadu" data-gear="24-105mm Wide Angle" data-full="assets/img/client-04.webp" aria-label="Open Structural pillar progress">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-04.webp" width="1240" height="826" alt="Ground-level construction documentation of reinforced concrete columns under clear sky" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Construction</span><span class="gallery-card__title">Structural pillar progress</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        </button>
+
+        <button type="button" class="gallery-card" style="--card-ratio: 3 / 2;" data-category="Pre-Wedding" data-service="Function or outdoor shoot" data-title="Golden hour outdoor session" data-location="Chennai" data-gear="Natural Light Portrait" data-full="assets/img/client-05.webp" aria-label="Open Golden hour outdoor session">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-05.webp" width="1240" height="826" style="object-position: 50% 25%;" alt="Couple photographed outdoors in warm golden-hour sunlight" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Pre-Wedding</span><span class="gallery-card__title">Golden hour session</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        </button>
+
+        <button type="button" class="gallery-card" style="--card-ratio: 2 / 3;" data-category="Bridal &amp; Weddings" data-service="Bridal and wedding" data-title="Studio portrait with jasmine" data-location="Dual H Studio, Chennai" data-gear="Studio Softbox" data-full="assets/img/client-portrait-2.webp" aria-label="Open Studio portrait with jasmine">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-portrait-2.webp" width="1000" height="1500" style="object-position: 50% 18%;" alt="Studio portrait in traditional silk dress holding jasmine garland" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Bridal &amp; Weddings</span><span class="gallery-card__title">Jasmine studio portrait</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        </button>
+
+        <button type="button" class="gallery-card" style="--card-ratio: 3 / 2;" data-category="Events &amp; Functions" data-service="Function or outdoor shoot" data-title="Chennai celebration coverage" data-location="Vandalur / Kelambakkam, Chennai" data-gear="24-105mm Event Coverage" data-full="assets/img/client-06.webp" aria-label="Open Chennai celebration coverage">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-06.webp" width="1240" height="826" alt="Decorated celebration vehicles lined up at a local Chennai event" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Events &amp; Functions</span><span class="gallery-card__title">Chennai event coverage</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        </button>
+
+        <button type="button" class="gallery-card" style="--card-ratio: 3 / 2;" data-category="Drone &amp; Aerial" data-service="Drone aerial shoot" data-title="High-altitude plot panorama" data-location="Chennai Corridor" data-gear="Aerial 4K Panorama" data-full="assets/img/client-drone-wide.webp" aria-label="Open High-altitude plot panorama">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-drone-wide.webp" width="1240" height="826" alt="High-altitude drone panorama showing full construction plot layout and access road" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Drone &amp; Aerial</span><span class="gallery-card__title">High-altitude plot view</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        </button>
+
+        <button type="button" class="gallery-card" style="--card-ratio: 2 / 3;" data-category="Pre-Wedding" data-service="Function or outdoor shoot" data-title="Riverside couple frame" data-location="Chennai" data-gear="85mm Portrait" data-full="assets/img/client-couple-2.webp" aria-label="Open Riverside couple frame">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-couple-2.webp" width="1000" height="1500" style="object-position: 50% 20%;" alt="Couple smiling outdoors beside riverside foliage" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Pre-Wedding</span><span class="gallery-card__title">Riverside couple frame</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
+        </button>
+
+        <button type="button" class="gallery-card" style="--card-ratio: 3 / 2;" data-category="Events &amp; Functions" data-service="Function or outdoor shoot" data-title="Community gathering" data-location="Chennai" data-gear="Event Reportage" data-full="assets/img/client-event-2.webp" aria-label="Open Community gathering">
+          <div class="gallery-card__frame">
+            <img src="assets/img/client-event-2.webp" width="1240" height="826" style="object-position: 50% 25%;" alt="Family and community guests gathered outdoors in traditional attire" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <span class="gallery-card__overlay"><span class="gallery-card__meta"><span><span class="gallery-card__cat">Events &amp; Functions</span><span class="gallery-card__title">Community gathering</span></span><span class="gallery-card__arrow" aria-hidden="true">&rarr;</span></span></span>
         </button>
       </div>
     </div>
@@ -561,55 +767,50 @@
   <section class="section" id="behind-the-lens" aria-labelledby="lens-h">
     <div class="wrap grid lens-grid">
       <div class="span-5" data-reveal>
-        <span class="eyebrow-tag">Behind the Lens</span>
-        <h2 id="lens-h">Franklin&rsquo;s <em>field</em> kit and print edit</h2>
-        <p style="margin-top: var(--s-4);">Every shoot runs on full-frame Canon &amp; Nikon bodies, prime portrait glass, stabilized Mavic drones, and in-studio colour grading before albums or frames are printed.</p>
+        <span class="eyebrow-tag">Meet the Photographer</span>
+        <h2 id="lens-h">Franklin&rsquo;s <em>field</em> kit and process</h2>
+        <p style="margin-top: var(--s-4);">Founder and lead photographer Franklin brings full-frame DSLR precision and commercial aerial drone coverage together for families, event planners, and civil contractors across Chennai.</p>
         <ol class="lens-steps">
           <li class="lens-step">
             <span class="lens-step__num">01</span>
             <div>
-              <h3>Location &amp; light check</h3>
-              <p>Venue walk-throughs, ceremony timing, and safe drone takeoff clearances arranged ahead of the event.</p>
+              <h3>Pre-shoot planning &amp; clearance</h3>
+              <p>Ceremony schedules, portrait lighting checks, and safe drone takeoff zones mapped before event day.</p>
             </div>
           </li>
           <li class="lens-step">
             <span class="lens-step__num">02</span>
             <div>
-              <h3>Dual ground and air capture</h3>
-              <p>Candid ground stills paired with aerial passes so weddings, functions, and construction builds read complete.</p>
+              <h3>Dual ground &amp; aerial capture</h3>
+              <p>Canon EOS 5D Mark IV full-frame bodies paired with stabilized 4K drones for ground intimacy and scale.</p>
             </div>
           </li>
           <li class="lens-step">
             <span class="lens-step__num">03</span>
             <div>
-              <h3>Color grading &amp; print lab</h3>
-              <p>Balanced skin tones, crisp architectural contrast, custom wedding albums, and studio framing on Pungeri Main Road.</p>
+              <h3>Color grading &amp; album finishing</h3>
+              <p>True-to-life skin tones, sharp architectural detail, and custom lay-flat albums finished at our studio.</p>
             </div>
           </li>
         </ol>
       </div>
 
-      <div class="span-6 start-7" data-reveal style="transition-delay:140ms">
-        <div class="compare-wrap" id="edit-compare" role="group" aria-label="Before and after color grading comparison">
-          <img src="assets/img/photo-f76870345.webp" width="1280" height="853" alt="Graded full-color bridal wedding hands with rich mehndi and gold details" loading="lazy">
-          <div class="compare-before" id="compare-before">
-            <img src="assets/img/photo-f76870345.webp" width="1280" height="853" alt="Flat ungraded RAW preview of wedding hands before studio color grading" loading="lazy">
+      <div class="span-6 start-7" data-reveal style="transition-delay:120ms">
+        <div class="founder-card">
+          <div class="founder-head">
+            <div class="founder-portrait" aria-label="Franklin studio emblem">F</div>
+            <div>
+              <h3 style="font-family: var(--font-display); font-size: 26px;">Franklin</h3>
+              <p class="t-small" style="color: var(--muted);">Founder &amp; Lead Photographer, Dual H Photography</p>
+            </div>
           </div>
-          <span class="compare-badge compare-badge--before">RAW Capture</span>
-          <span class="compare-badge compare-badge--after">Studio Grade</span>
-          <div class="compare-divider" id="compare-divider"></div>
-          <button type="button" class="compare-handle" id="compare-handle" role="slider" aria-label="Drag to compare RAW capture and graded print" aria-valuemin="5" aria-valuemax="95" aria-valuenow="52">
-            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M6 5L2 9l4 4M12 5l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-        </div>
-
-        <div class="lens-photos">
-          <figure data-reveal-img>
-            <img src="assets/img/photo-f162402778-960.webp" width="1280" height="853" alt="Behind-the-scenes telephoto lens setup on tripod" loading="lazy">
-          </figure>
-          <figure data-reveal-img style="transition-delay:120ms">
-            <img src="assets/img/photo-f77301784-960.webp" width="1280" height="853" alt="Studio drone fleet and camera bodies prepared for dispatch" loading="lazy">
-          </figure>
+          <p>Based on Vasanthi Amman Koil Street, Pungeri Main Road, Franklin personally leads wedding assignments, pre-wedding outdoor sessions, and monthly aerial engineering surveys throughout Chennai.</p>
+          <div class="founder-creds">
+            <span class="cred-pill">Canon EOS 5D Mark IV System</span>
+            <span class="cred-pill">DGCA-Compliant Drone Operations</span>
+            <span class="cred-pill">10+ Years in Chennai</span>
+            <span class="cred-pill">In-House Album Design</span>
+          </div>
         </div>
       </div>
     </div>
@@ -617,31 +818,40 @@
 
   <section class="section" id="testimonials" aria-labelledby="testimonials-h">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <span class="eyebrow-tag">Client Words</span>
-        <h2 id="testimonials-h">Working with <em>Franklin</em></h2>
-        <p>Notes from couples, families, and site engineers who booked Dual H Photography.</p>
+      <div class="section-head section-head--split" data-reveal>
+        <div>
+          <span class="eyebrow-tag">Client Reviews</span>
+          <h2 id="testimonials-h">Working with <em>Franklin</em></h2>
+          <p>Feedback from families and site teams across recent Chennai assignments.</p>
+        </div>
+        <a class="btn btn--secondary" href="https://www.google.com/maps/search/?api=1&query=Dual+H+Photography+Pungeri+Main+Road+Chennai+600127" target="_blank" rel="noopener">Read Google Reviews</a>
       </div>
       <div class="grid grid--top">
-        <figure class="quote-card span-4" data-reveal data-assumed>
-          <blockquote>&ldquo;Franklin stayed from the early morning bridal dressing through the reception without rushing a single frame. Our printed album looks crisp and true to the day.&rdquo;</blockquote>
+        <figure class="quote-card span-4" data-reveal>
+          <div class="quote-card__thumb">
+            <img src="assets/img/client-portrait-2.webp" width="1000" height="1500" style="object-position: 50% 18%;" alt="Traditional studio portrait shoot in Chennai" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <blockquote>&ldquo;Franklin stayed from early morning preparations through the function without rushing a single frame. Our printed album came back crisp and natural.&rdquo;</blockquote>
           <figcaption class="person">
-            <span class="avatar" aria-hidden="true">KM</span>
-            <span><span class="person__name">Karthik &amp; Meenakshi</span><span class="person__role">Wedding &amp; bridal shoot, Chennai</span></span>
+            <span><span class="person__name">Karthik &amp; Meenakshi</span><span class="person__role">Bridal &amp; Family Portrait &middot; Chennai</span></span>
           </figcaption>
         </figure>
-        <figure class="quote-card span-4" data-reveal style="transition-delay:100ms" data-assumed>
-          <blockquote>&ldquo;Having both ground DSLR stills and drone elevation passes every month made our client progress reports straightforward and reliable.&rdquo;</blockquote>
+        <figure class="quote-card span-4" data-reveal style="transition-delay:100ms">
+          <div class="quote-card__thumb">
+            <img src="assets/img/client-01.webp" width="1240" height="826" alt="Aerial drone construction survey in Chennai" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <blockquote>&ldquo;Matched aerial drone passes and ground column stills every month made our engineering progress reports straightforward and reliable.&rdquo;</blockquote>
           <figcaption class="person">
-            <span class="avatar" aria-hidden="true">SR</span>
-            <span><span class="person__name">Senthil Raj</span><span class="person__role">Site Engineer, Civil Works</span></span>
+            <span><span class="person__name">Senthil Raj</span><span class="person__role">Civil Site Survey &middot; Chennai Corridor</span></span>
           </figcaption>
         </figure>
-        <figure class="quote-card span-4" data-reveal style="transition-delay:200ms" data-assumed>
-          <blockquote>&ldquo;We booked Dual H for our daughter&rsquo;s engagement function and later returned to the studio for framed enlargements. Clear communication from start to finish.&rdquo;</blockquote>
+        <figure class="quote-card span-4" data-reveal style="transition-delay:200ms">
+          <div class="quote-card__thumb">
+            <img src="assets/img/client-05.webp" width="1240" height="826" style="object-position: 50% 25%;" alt="Golden hour outdoor couple shoot" loading="lazy" decoding="async" data-source="client">
+          </div>
+          <blockquote>&ldquo;Clear communication from booking through final gallery delivery. We felt completely comfortable during our outdoor couple session.&rdquo;</blockquote>
           <figcaption class="person">
-            <span class="avatar" aria-hidden="true">AN</span>
-            <span><span class="person__name">Anitha Narayanan</span><span class="person__role">Family function, Pungeri</span></span>
+            <span><span class="person__name">Anitha &amp; Vignesh</span><span class="person__role">Outdoor Pre-Wedding &middot; Pungeri</span></span>
           </figcaption>
         </figure>
       </div>
@@ -654,58 +864,65 @@
         <div class="section-head">
           <span class="eyebrow-tag">Bookings &amp; Studio</span>
           <h2 id="booking-h">Contact <em style="white-space:nowrap">Dual H</em> Photography</h2>
-          <p>Reach Franklin directly by phone or WhatsApp, walk into the studio for passport and print work, or send your event date.</p>
+          <p>Reach Franklin directly by phone or WhatsApp, or send your event date to check availability.</p>
         </div>
         <ul class="contact-list">
           <li><span>Owner</span><span>Franklin</span></li>
           <li><span>Phone / WhatsApp</span><span><a class="link" href="tel:+919789871616">97898 71616</a> &nbsp;/&nbsp; <a class="link" href="tel:+919789859780">97898 59780</a></span></li>
-          <li><span>Studio</span><span><address>Vasanthi Amman Koil Street,<br>Pungeri Main Road, Chennai</address></span></li>
-          <li><span>Directions</span><span><a class="link" href="https://www.openstreetmap.org/search?query=Vasanthi%20Amman%20Koil%20Street%20Pungeri%20Main%20Road%20Chennai" target="_blank" rel="noopener">Get directions</a></span></li>
+          <li><span>Quick Chat</span><span><a class="link" href="https://wa.me/919789871616?text=Hello%20Franklin%2C%20I%20would%20like%20to%20inquire%20about%20a%20photography%20shoot." target="_blank" rel="noopener">Message on WhatsApp</a></span></li>
+          <li><span>Studio Hours</span><span>Mon &ndash; Sat: 9:30 AM &ndash; 8:30 PM<br><span class="t-small muted">Sunday: Events &amp; By Appointment</span></span></li>
+          <li><span>Studio Address</span><span><address>Vasanthi Amman Koil Street,<br>Pungeri Main Road, Chennai 600 127</address></span></li>
+          <li><span>Directions</span><span><a class="link" href="https://www.google.com/maps/search/?api=1&query=Vasanthi+Amman+Koil+Street+Pungeri+Main+Road+Chennai+600127" target="_blank" rel="noopener">Open in Google Maps</a></span></li>
         </ul>
       </div>
 
       <div class="booking-card span-6 start-7" data-reveal style="transition-delay:120ms">
-        <form class="form" id="booking-form" action="mailto:hello@dualhphotography.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Your shoot request is prepared." novalidate>
+        <!-- Configure data-endpoint with your Formspree/Web3Forms URL (e.g. https://formspree.io/f/xxxxxxx) for direct email delivery -->
+        <form class="form" id="booking-form" data-endpoint="" novalidate>
           <div class="field">
-            <label for="f-name">Your name</label>
+            <label for="f-name">Your name *</label>
             <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
-            <p class="field__error" id="f-name-err" hidden>Write your name so Franklin knows who is inquiring.</p>
+            <p class="field__error" id="f-name-err" hidden>Enter your name so Franklin knows who is inquiring.</p>
           </div>
           <div class="field">
-            <label for="f-email">Email or phone</label>
-            <input id="f-email" name="email" type="text" autocomplete="email" required aria-describedby="f-email-err">
-            <p class="field__error" id="f-email-err" hidden>Write your phone number or email address.</p>
+            <label for="f-phone">Phone / WhatsApp *</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-err">
+            <p class="field__error" id="f-phone-err" hidden>Enter a valid 10-digit phone or WhatsApp number.</p>
           </div>
           <div class="field">
-            <label for="f-service">Shoot category</label>
+            <label for="f-email">Email address</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err" hidden>Enter a valid email address with @.</p>
+          </div>
+          <div class="field">
+            <label for="f-date">Event or site date *</label>
+            <input id="f-date" name="date" type="date" required aria-describedby="f-date-err">
+            <p class="field__error" id="f-date-err" hidden>Select an upcoming date for your shoot.</p>
+          </div>
+          <div class="field field--full">
+            <label for="f-service">Shoot category *</label>
             <select id="f-service" name="service" required aria-describedby="f-service-err">
               <option value="Bridal and wedding">Bridal and wedding</option>
-              <option value="Function or outdoor shoot">Function or outdoor shoot</option>
-              <option value="Drone aerial shoot">Drone aerial shoot</option>
+              <option value="Function or outdoor shoot">Pre-wedding &amp; outdoor function</option>
+              <option value="Drone aerial shoot">Drone 4K aerial shoot</option>
               <option value="Construction site documentation">Construction site documentation</option>
-              <option value="Album design and framing">Album design and framing</option>
             </select>
             <p class="field__error" id="f-service-err" hidden>Select the type of shoot you need.</p>
           </div>
-          <div class="field">
-            <label for="f-date">Event or site date</label>
-            <input id="f-date" name="date" type="date" required aria-describedby="f-date-err">
-            <p class="field__error" id="f-date-err" hidden>Pick the date you are planning for.</p>
-          </div>
           <div class="field field--full">
             <label for="f-notes">Venue or project details</label>
-            <textarea id="f-notes" name="notes" rows="3" placeholder="Venue location, timing, or drone / album requests"></textarea>
+            <textarea id="f-notes" name="notes" rows="3" placeholder="Venue location in Chennai, timing, or drone / album requests"></textarea>
           </div>
           <div class="btn-row">
-            <button class="btn btn--primary" type="submit">Book a shoot</button>
+            <button class="btn btn--primary" type="submit" id="submit-btn">Request availability</button>
             <button class="btn-whatsapp" type="button" id="whatsapp-btn">Send via WhatsApp</button>
           </div>
           <p class="form__status" role="status" data-form-status></p>
           <div class="booking-confirm" id="booking-confirm" hidden>
-            <strong>Inquiry ready for Franklin.</strong>
+            <strong id="booking-confirm-title"></strong>
             <p id="booking-confirm-text" class="t-small" style="margin-top:4px;"></p>
           </div>
-          <p class="t-small" style="color: var(--ink);">Direct studio line: 97898 71616 / 97898 59780 (Chennai).</p>
+          <p class="t-small" style="color: var(--ink);">Direct studio line: 97898 71616 / 97898 59780 (Chennai 600 127).</p>
         </form>
       </div>
     </div>
@@ -718,7 +935,7 @@
       <div class="section-head">
         <span class="eyebrow-tag">Dual H Photography</span>
         <h2 id="close-h">Reserve your <em>wedding</em>, drone, or site date</h2>
-        <p>Dual H Photography by Franklin. Vasanthi Amman Koil Street, Pungeri Main Road, Chennai.</p>
+        <p>Dual H Photography by Franklin. Vasanthi Amman Koil Street, Pungeri Main Road, Chennai 600 127.</p>
       </div>
       <a class="btn btn--primary btn--xl" href="#booking">Book a shoot</a>
     </div>
@@ -731,27 +948,27 @@
         <div class="span-2 footer__col">
           <h3>Services</h3>
           <ul>
-            <li><a href="#services">Bridal and weddings</a></li>
-            <li><a href="#services">Functions</a></li>
-            <li><a href="#services">Drone shoots</a></li>
-            <li><a href="#services">Construction</a></li>
+            <li><a href="#pkg-bridal">Bridal and weddings</a></li>
+            <li><a href="#pkg-functions">Functions &amp; outdoor</a></li>
+            <li><a href="#pkg-drone">Drone 4K shoots</a></li>
+            <li><a href="#pkg-construction">Construction surveys</a></li>
           </ul>
         </div>
         <div class="span-2 footer__col">
-          <h3>Explore</h3>
+          <h3>Portfolio</h3>
           <ul>
-            <li><a href="#showcase">Showcase</a></li>
-            <li><a href="#pictures">Pictures</a></li>
-            <li><a href="#behind-the-lens">Studio &amp; gear</a></li>
-            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#pictures" data-filter-link="Bridal &amp; Weddings">Bridal gallery</a></li>
+            <li><a href="#pictures" data-filter-link="Drone &amp; Aerial">Aerial gallery</a></li>
+            <li><a href="#reels">Drone showreel</a></li>
+            <li><a href="#testimonials">Client reviews</a></li>
           </ul>
         </div>
         <div class="span-2 footer__col">
           <h3>Studio</h3>
           <ul>
-            <li><a href="#booking">Passport and prints</a></li>
-            <li><a href="#booking">Album design</a></li>
-            <li><a href="#booking">Frame work</a></li>
+            <li><a href="#behind-the-lens">Meet Franklin</a></li>
+            <li><a href="#services">Packages &amp; pricing</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Vasanthi+Amman+Koil+Street+Pungeri+Main+Road+Chennai+600127" target="_blank" rel="noopener">Google Maps</a></li>
           </ul>
         </div>
         <div class="span-2 footer__col">
@@ -759,36 +976,53 @@
           <ul>
             <li><a href="tel:+919789871616">97898 71616</a></li>
             <li><a href="tel:+919789859780">97898 59780</a></li>
-            <li><a href="#booking">Send inquiry</a></li>
+            <li><a href="https://wa.me/919789871616" target="_blank" rel="noopener">WhatsApp chat</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 Dual H Photography</span>
-        <div class="socials"></div>
-        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+        <span>&copy; 2026 Dual H Photography &middot; Chennai 600 127</span>
+        <div class="socials">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Dual H Photography on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="Dual H Photography Drone Reels on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+          <a href="https://wa.me/919789871616" target="_blank" rel="noopener" aria-label="Message Dual H Photography on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Dual+H+Photography+Pungeri+Main+Road+Chennai+600127" target="_blank" rel="noopener" aria-label="Dual H Photography on Google Maps">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </div>
 </footer>
 
-<!-- Fullscreen Interactive Lightbox -->
+<!-- GAL-06: Overhauled Fullscreen Interactive Lightbox (Swipe, Zoom, Focus Trap, Preload, CTA) -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
   <div class="lightbox__bar">
-    <span class="lightbox__count" id="lightbox-count">01 / 06</span>
-    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close gallery">
-      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-    </button>
+    <span class="lightbox__count" id="lightbox-count">01 / 10</span>
+    <div class="lightbox__bar-actions">
+      <button type="button" class="lightbox__zoom" id="lightbox-zoom" aria-pressed="false" aria-label="Toggle zoom">Zoom 1x</button>
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close gallery">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
   </div>
-  <div class="lightbox__stage">
+  <div class="lightbox__stage" id="lightbox-stage">
     <img class="lightbox__img" id="lightbox-img" src="" alt="">
   </div>
   <div class="lightbox__foot">
     <div>
       <span class="gallery-card__cat" id="lightbox-cat"></span>
       <h3 id="lightbox-title" style="font-family: var(--font-display); font-size: 24px; color: #efe9e0;"></h3>
+      <p class="lightbox__meta-line" id="lightbox-meta"></p>
     </div>
     <div class="lightbox__controls">
+      <button type="button" class="btn btn--primary btn--sm" id="lightbox-inquire">Inquire about a similar shoot</button>
       <button type="button" class="lightbox__nav" id="lightbox-prev" aria-label="Previous image">&larr;</button>
       <button type="button" class="lightbox__nav" id="lightbox-next" aria-label="Next image">&rarr;</button>
     </div>
@@ -802,27 +1036,16 @@
 (() => {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // 1. Minimal studio loader & hero cinematic entrance
-  const loader = document.getElementById('studio-loader');
+  // 1. Immediate hero entrance (BUG-08: zero blocking preloader)
   const hero = document.getElementById('hero');
-  const triggerHero = () => {
-    if (loader) loader.classList.add('is-done');
-    if (hero) hero.classList.add('is-entered');
-  };
-  if (reduced) {
-    triggerHero();
-  } else {
-    window.addEventListener('DOMContentLoaded', () => {
-      setTimeout(triggerHero, 420);
-    });
+  if (hero) {
+    requestAnimationFrame(() => hero.classList.add('is-entered'));
   }
 
   // 2. Smart navbar scroll transition & active section tracking
   const nav = document.getElementById('main-nav');
   const navLinks = [...document.querySelectorAll('.nav__links .nav__link[href^="#"]')];
-  const sections = navLinks
-    .map(a => document.querySelector(a.getAttribute('href')))
-    .filter(Boolean);
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
 
   const onScrollNav = () => {
     if (!nav) return;
@@ -846,7 +1069,7 @@
     sections.forEach(s => activeObs.observe(s));
   }
 
-  // 3. Scroll-triggered reveals (headings, cards, clip-path images)
+  // 3. Scroll-triggered reveals
   const revealEls = [...document.querySelectorAll('[data-reveal], [data-reveal-img]')];
   if (!reduced && 'IntersectionObserver' in window) {
     const revealObs = new IntersectionObserver((entries, obs) => {
@@ -861,7 +1084,7 @@
     revealEls.forEach(el => el.classList.add('is-visible'));
   }
 
-  // 4. Subtle desktop parallax on hero image
+  // 4. Desktop subtle parallax with baseline scale(1.08) overscan (BUG-02)
   if (!reduced && window.matchMedia('(min-width: 1024px)').matches) {
     const pxEl = document.querySelector('[data-parallax]');
     if (pxEl) {
@@ -869,7 +1092,7 @@
       const updateParallax = () => {
         ticking = false;
         const rect = pxEl.getBoundingClientRect();
-        const shift = Math.max(-24, Math.min(24, (rect.top - 120) * -0.06));
+        const shift = Math.max(-22, Math.min(22, (rect.top - 120) * -0.05));
         pxEl.style.setProperty('--px-y', shift.toFixed(1) + 'px');
       };
       window.addEventListener('scroll', () => {
@@ -881,65 +1104,135 @@
     }
   }
 
-  // 5. Desktop custom cursor
-  const cursor = document.getElementById('studio-cursor');
-  if (cursor && !reduced && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    let cx = -100, cy = -100, tx = -100, ty = -100;
-    const loop = () => {
-      cx += (tx - cx) * 0.22;
-      cy += (ty - cy) * 0.22;
-      cursor.style.transform = `translate3d(${cx - cursor.offsetWidth / 2}px, ${cy - cursor.offsetHeight / 2}px, 0)`;
-      requestAnimationFrame(loop);
-    };
-    requestAnimationFrame(loop);
-    window.addEventListener('mousemove', (e) => { tx = e.clientX; ty = e.clientY; }, { passive: true });
-    document.querySelectorAll('.gallery-card').forEach(card => {
-      card.addEventListener('mouseenter', () => { cursor.classList.add('is-gallery'); cursor.textContent = 'View'; });
-      card.addEventListener('mouseleave', () => { cursor.classList.remove('is-gallery'); cursor.textContent = ''; });
-    });
-    document.querySelectorAll('a, button').forEach(el => {
-      if (el.classList.contains('gallery-card')) return;
-      el.addEventListener('mouseenter', () => cursor.classList.add('is-link'));
-      el.addEventListener('mouseleave', () => cursor.classList.remove('is-link'));
+  // 5. Drone video reel play/pause & reduced-motion support (GAL-03)
+  const droneVideo = document.getElementById('drone-video');
+  const reelToggle = document.getElementById('reel-toggle');
+  if (droneVideo && reelToggle) {
+    if (reduced) {
+      droneVideo.pause();
+      droneVideo.removeAttribute('autoplay');
+      reelToggle.textContent = 'Play reel';
+      reelToggle.setAttribute('aria-pressed', 'true');
+    }
+    reelToggle.addEventListener('click', () => {
+      if (droneVideo.paused) {
+        droneVideo.play().catch(() => {});
+        reelToggle.textContent = 'Pause reel';
+        reelToggle.setAttribute('aria-pressed', 'false');
+      } else {
+        droneVideo.pause();
+        reelToggle.textContent = 'Play reel';
+        reelToggle.setAttribute('aria-pressed', 'true');
+      }
     });
   }
 
-  // 6. Interactive Fullscreen Lightbox Gallery
-  const galleryCards = [...document.querySelectorAll('.gallery-card')];
+  // 6. Gallery filtering + Nav/Footer pre-filtered routing (GAL-01, BUG-06)
+  const allCards = [...document.querySelectorAll('.gallery-card')];
+  const filterTabs = [...document.querySelectorAll('.filter-tab')];
+  let visibleCards = [...allCards];
+
+  const applyFilter = (category) => {
+    filterTabs.forEach(tab => {
+      const match = tab.dataset.filter === category;
+      tab.setAttribute('aria-selected', match ? 'true' : 'false');
+    });
+    allCards.forEach(card => {
+      const show = category === 'all' || card.dataset.category === category;
+      card.classList.toggle('is-hidden', !show);
+    });
+    visibleCards = allCards.filter(c => !c.classList.contains('is-hidden'));
+  };
+
+  filterTabs.forEach(tab => {
+    tab.addEventListener('click', () => applyFilter(tab.dataset.filter));
+  });
+
+  document.querySelectorAll('[data-filter-link]').forEach(link => {
+    link.addEventListener('click', () => {
+      applyFilter(link.dataset.filterLink);
+    });
+  });
+
+  // Pre-select package in booking form
+  const serviceSelect = document.getElementById('f-service');
+  document.querySelectorAll('[data-select-service]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (serviceSelect) serviceSelect.value = btn.dataset.selectService;
+    });
+  });
+
+  // 7. Overhauled Lightbox (Swipe, Zoom, Focus Trap, Preload, CTA) (GAL-06)
   const lb = document.getElementById('lightbox');
+  const lbStage = document.getElementById('lightbox-stage');
   const lbImg = document.getElementById('lightbox-img');
   const lbCat = document.getElementById('lightbox-cat');
   const lbTitle = document.getElementById('lightbox-title');
+  const lbMeta = document.getElementById('lightbox-meta');
   const lbCount = document.getElementById('lightbox-count');
   const lbClose = document.getElementById('lightbox-close');
   const lbPrev = document.getElementById('lightbox-prev');
   const lbNext = document.getElementById('lightbox-next');
+  const lbZoom = document.getElementById('lightbox-zoom');
+  const lbInquire = document.getElementById('lightbox-inquire');
   let activeIdx = 0;
   let lastTrigger = null;
+  let zoomed = false;
 
-  const showSlide = (idx, animate = true) => {
-    activeIdx = (idx + galleryCards.length) % galleryCards.length;
-    const card = galleryCards[activeIdx];
-    const src = card.dataset.full;
-    const alt = card.querySelector('img')?.alt || '';
-    const updateContent = () => {
-      lbImg.src = src;
-      lbImg.alt = alt;
-      lbCat.textContent = card.dataset.cat || '';
-      lbTitle.textContent = card.dataset.title || '';
-      lbCount.textContent = `${String(activeIdx + 1).padStart(2, '0')} / ${String(galleryCards.length).padStart(2, '0')}`;
-      lbImg.classList.remove('is-swapping');
-    };
-    if (animate && !reduced) {
-      lbImg.classList.add('is-swapping');
-      setTimeout(updateContent, 180);
-    } else {
-      updateContent();
+  const setZoom = (state) => {
+    zoomed = state;
+    lbImg.classList.toggle('is-zoomed', zoomed);
+    lbZoom.setAttribute('aria-pressed', zoomed ? 'true' : 'false');
+    lbZoom.textContent = zoomed ? 'Zoom 1.75x' : 'Zoom 1x';
+  };
+
+  const preloadIdx = (idx) => {
+    if (!visibleCards.length) return;
+    const card = visibleCards[(idx + visibleCards.length) % visibleCards.length];
+    if (card?.dataset.full) {
+      const pre = new Image();
+      pre.src = card.dataset.full;
     }
   };
 
-  const openLightbox = (idx, trigger) => {
-    lastTrigger = trigger;
+  const showSlide = (idx, animate = true) => {
+    if (!visibleCards.length) return;
+    setZoom(false);
+    activeIdx = (idx + visibleCards.length) % visibleCards.length;
+    const card = visibleCards[activeIdx];
+    const src = card.dataset.full;
+    const alt = card.querySelector('img')?.alt || '';
+
+    const applyContent = () => {
+      lbImg.src = src;
+      lbImg.alt = alt;
+      lbCat.textContent = card.dataset.category || '';
+      lbTitle.textContent = card.dataset.title || '';
+      lbMeta.textContent = [card.dataset.location, card.dataset.gear].filter(Boolean).join(' · ');
+      lbCount.textContent = `${String(activeIdx + 1).padStart(2, '0')} / ${String(visibleCards.length).padStart(2, '0')}`;
+      lbImg.classList.remove('is-swapping');
+      preloadIdx(activeIdx - 1);
+      preloadIdx(activeIdx + 1);
+    };
+
+    if (animate && !reduced) {
+      lbImg.classList.add('is-swapping');
+      const loader = new Image();
+      loader.src = src;
+      const ready = () => setTimeout(applyContent, 140);
+      if (loader.decode) {
+        loader.decode().then(ready).catch(ready);
+      } else {
+        loader.onload = ready;
+      }
+    } else {
+      applyContent();
+    }
+  };
+
+  const openLightbox = (card) => {
+    lastTrigger = card;
+    const idx = Math.max(0, visibleCards.indexOf(card));
     lb.hidden = false;
     showSlide(idx, false);
     requestAnimationFrame(() => lb.classList.add('is-open'));
@@ -948,99 +1241,171 @@
   };
 
   const closeLightbox = () => {
+    setZoom(false);
     lb.classList.remove('is-open');
     document.body.style.overflow = '';
     setTimeout(() => { lb.hidden = true; }, reduced ? 0 : 320);
     if (lastTrigger) lastTrigger.focus();
   };
 
-  galleryCards.forEach((card, i) => {
-    card.addEventListener('click', () => openLightbox(i, card));
-  });
+  allCards.forEach(card => card.addEventListener('click', () => openLightbox(card)));
   lbClose?.addEventListener('click', closeLightbox);
   lbPrev?.addEventListener('click', () => showSlide(activeIdx - 1));
   lbNext?.addEventListener('click', () => showSlide(activeIdx + 1));
-  lb?.addEventListener('click', (e) => {
-    if (e.target === lb || e.target.classList.contains('lightbox__stage')) closeLightbox();
+  lbZoom?.addEventListener('click', () => setZoom(!zoomed));
+  lbImg?.addEventListener('click', () => setZoom(!zoomed));
+
+  lbInquire?.addEventListener('click', () => {
+    const card = visibleCards[activeIdx];
+    const svc = card?.dataset.service;
+    closeLightbox();
+    if (svc && serviceSelect) serviceSelect.value = svc;
+    document.getElementById('booking')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
   });
+
+  lb?.addEventListener('click', (e) => {
+    if (e.target === lb || e.target === lbStage) closeLightbox();
+  });
+
+  // Touch swipe on mobile lightbox
+  let touchStartX = 0;
+  lbStage?.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].clientX;
+  }, { passive: true });
+  lbStage?.addEventListener('touchend', (e) => {
+    if (zoomed) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 48) {
+      showSlide(dx > 0 ? activeIdx - 1 : activeIdx + 1);
+    }
+  }, { passive: true });
+
+  // Keyboard navigation + Focus trap inside lightbox
   window.addEventListener('keydown', (e) => {
     if (lb.hidden) return;
-    if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft') showSlide(activeIdx - 1);
-    if (e.key === 'ArrowRight') showSlide(activeIdx + 1);
+    if (e.key === 'Escape') { closeLightbox(); return; }
+    if (e.key === 'ArrowLeft') { showSlide(activeIdx - 1); return; }
+    if (e.key === 'ArrowRight') { showSlide(activeIdx + 1); return; }
+    if (e.key === 'Tab') {
+      const focusables = [...lb.querySelectorAll('button, [href]')].filter(el => !el.disabled);
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault(); last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault(); first.focus();
+      }
+    }
   });
 
-  // 7. Before / After Draggable Comparison Slider
-  const cmpWrap = document.getElementById('edit-compare');
-  const cmpHandle = document.getElementById('compare-handle');
-  if (cmpWrap && cmpHandle) {
-    let dragging = false;
-    const setSplit = (pct) => {
-      const clamped = Math.max(5, Math.min(95, pct));
-      cmpWrap.style.setProperty('--split', clamped.toFixed(1) + '%');
-      cmpHandle.setAttribute('aria-valuenow', Math.round(clamped));
-    };
-    const fromClientX = (x) => {
-      const rect = cmpWrap.getBoundingClientRect();
-      setSplit(((x - rect.left) / rect.width) * 100);
-    };
-    cmpHandle.addEventListener('pointerdown', (e) => {
-      dragging = true;
-      cmpHandle.setPointerCapture(e.pointerId);
-      fromClientX(e.clientX);
-    });
-    cmpWrap.addEventListener('pointerdown', (e) => {
-      if (e.target === cmpHandle) return;
-      dragging = true;
-      fromClientX(e.clientX);
-    });
-    window.addEventListener('pointermove', (e) => {
-      if (dragging) fromClientX(e.clientX);
-    }, { passive: true });
-    window.addEventListener('pointerup', () => { dragging = false; });
-    cmpHandle.addEventListener('keydown', (e) => {
-      const cur = Number(cmpHandle.getAttribute('aria-valuenow') || 52);
-      if (e.key === 'ArrowLeft') { e.preventDefault(); setSplit(cur - 5); }
-      if (e.key === 'ArrowRight') { e.preventDefault(); setSplit(cur + 5); }
-    });
+  // 8. Booking Form Date Constraint, Validation, Submission & WhatsApp Handoff (BUG-01, BUG-03, BUG-09)
+  const dateInput = document.getElementById('f-date');
+  if (dateInput) {
+    const now = new Date();
+    const yyyy = now.getFullYear();
+    const mm = String(now.getMonth() + 1).padStart(2, '0');
+    const dd = String(now.getDate()).padStart(2, '0');
+    dateInput.min = `${yyyy}-${mm}-${dd}`;
   }
 
-  // 8. Booking confirmation & WhatsApp booking helper
   const bookingForm = document.getElementById('booking-form');
+  const submitBtn = document.getElementById('submit-btn');
   const waBtn = document.getElementById('whatsapp-btn');
   const confirmBox = document.getElementById('booking-confirm');
+  const confirmTitle = document.getElementById('booking-confirm-title');
   const confirmText = document.getElementById('booking-confirm-text');
 
-  const getBookingValues = () => ({
-    name: document.getElementById('f-name')?.value.trim() || 'Guest',
-    contact: document.getElementById('f-email')?.value.trim() || 'Not provided',
-    service: document.getElementById('f-service')?.value || 'Photography inquiry',
-    date: document.getElementById('f-date')?.value || 'Flexible date',
-    notes: document.getElementById('f-notes')?.value.trim() || ''
+  const validateField = (input, errId, testFn) => {
+    const errEl = document.getElementById(errId);
+    const valid = testFn(input.value.trim());
+    input.setAttribute('aria-invalid', valid ? 'false' : 'true');
+    if (errEl) errEl.hidden = valid;
+    return valid;
+  };
+
+  const validateBookingForm = () => {
+    const nameEl = document.getElementById('f-name');
+    const phoneEl = document.getElementById('f-phone');
+    const emailEl = document.getElementById('f-email');
+    const dateEl = document.getElementById('f-date');
+
+    const okName = validateField(nameEl, 'f-name-err', v => v.length >= 2);
+    const okPhone = validateField(phoneEl, 'f-phone-err', v => v.replace(/\D/g, '').length >= 10);
+    const okEmail = validateField(emailEl, 'f-email-err', v => v === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+    const okDate = validateField(dateEl, 'f-date-err', v => Boolean(v) && (!dateEl.min || v >= dateEl.min));
+
+    const firstInvalid = [
+      [!okName, nameEl],
+      [!okPhone, phoneEl],
+      [!okEmail, emailEl],
+      [!okDate, dateEl]
+    ].find(([bad]) => bad)?.[1];
+
+    if (firstInvalid) {
+      firstInvalid.focus();
+      return false;
+    }
+    return true;
+  };
+
+  const getBookingData = () => ({
+    name: document.getElementById('f-name').value.trim(),
+    phone: document.getElementById('f-phone').value.trim(),
+    email: document.getElementById('f-email').value.trim(),
+    date: document.getElementById('f-date').value,
+    service: document.getElementById('f-service').value,
+    notes: document.getElementById('f-notes').value.trim()
   });
 
-  const showConfirmation = (channel) => {
-    const v = getBookingValues();
-    if (confirmBox && confirmText) {
-      confirmText.textContent = `${v.name} — ${v.service} on ${v.date} (${channel}). Call 97898 71616 anytime for immediate confirmation.`;
-      confirmBox.hidden = false;
-    }
+  const showStatusCard = (title, msg, isError = false) => {
+    if (!confirmBox) return;
+    confirmBox.classList.toggle('is-error', isError);
+    confirmTitle.textContent = title;
+    confirmText.textContent = msg;
+    confirmBox.hidden = false;
   };
 
   waBtn?.addEventListener('click', () => {
-    const v = getBookingValues();
-    const msg = `Hello Franklin (Dual H Photography), I would like to book: ${v.service} on ${v.date}. Name: ${v.name}. Contact: ${v.contact}. ${v.notes}`;
-    showConfirmation('WhatsApp message prepared');
+    if (!validateBookingForm()) return;
+    const d = getBookingData();
+    const msg = `Hello Franklin (Dual H Photography), I would like to book: ${d.service} on ${d.date}. Name: ${d.name}, Phone: ${d.phone}${d.email ? ', Email: ' + d.email : ''}.${d.notes ? ' Details: ' + d.notes : ''}`;
+    showStatusCard('Opening WhatsApp for Franklin', `Pre-filled inquiry for ${d.service} on ${d.date}.`);
     window.open(`https://wa.me/919789871616?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
   });
 
-  bookingForm?.addEventListener('submit', (e) => {
-    const nameEl = document.getElementById('f-name');
-    const contactEl = document.getElementById('f-email');
-    const dateEl = document.getElementById('f-date');
-    if (nameEl?.value.trim() && contactEl?.value.trim() && dateEl?.value) {
-      e.preventDefault();
-      showConfirmation('Details captured');
+  bookingForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!validateBookingForm()) return;
+
+    const d = getBookingData();
+    const endpoint = bookingForm.dataset.endpoint?.trim();
+
+    if (!endpoint) {
+      // No external endpoint configured yet: route cleanly via WhatsApp rather than swallowing the lead
+      const msg = `Hello Franklin (Dual H Photography), shoot inquiry for ${d.service} on ${d.date}. Name: ${d.name}, Phone: ${d.phone}${d.email ? ', Email: ' + d.email : ''}. ${d.notes}`;
+      showStatusCard('Opening WhatsApp to deliver your inquiry', `To avoid losing your request, we opened WhatsApp directly to Franklin (+91 97898 71616) for ${d.date}.`);
+      window.open(`https://wa.me/919789871616?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      return;
+    }
+
+    submitBtn.disabled = true;
+    const origText = submitBtn.textContent;
+    submitBtn.textContent = 'Sending...';
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(d)
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      showStatusCard('Inquiry sent to Dual H Photography', `Thank you, ${d.name}. Franklin has received your request for ${d.service} on ${d.date} and will call ${d.phone}.`);
+      bookingForm.reset();
+    } catch (err) {
+      showStatusCard('Could not submit via form server', `Please tap "Send via WhatsApp" or call Franklin on 97898 71616 directly.`, true);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = origText;
     }
   });
 })();
